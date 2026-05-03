@@ -1,0 +1,22 @@
+source venv/bin/activate
+
+
+# Data paths and API URLs
+python -m src.data.camera_map
+
+# 1. Collect real data (run this to continuously gather new data)
+# Press Ctrl+C to stop it when you have enough
+python src/data/live_data_collector.py
+# OR stop automatically at 3000 image rows:
+# python src/data/live_data_collector.py --target-images 3000
+
+# (Optional) If you need to backfill historical data again:
+# python src/data/backfill_history.py --days 30 --chunk-days 5
+# python src/data/backfill_images.py
+
+# 2. Train models (run after you have collected new data)
+python src/models/train_sensor.py
+python src/models/train_visual.py
+
+# 4. Run the app
+streamlit run app.py

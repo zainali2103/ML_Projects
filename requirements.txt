@@ -1,0 +1,16 @@
+Pillow
+numpy
+pandas
+scikit-learn
+xgboost
+torch
+torchvision
+opencv-python
+matplotlib
+seaborn
+requests
+python-dotenv
+jupyter
+pytest
+streamlit
+plotly
