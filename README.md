@@ -186,13 +186,6 @@ Weather and camera data from **[Digitraffic](https://www.digitraffic.fi/en/)** (
 
 ---
 
-## Author
-
-**Ali Zain** - Data Analyst and Data Scientist
-GitHub: [@zainali2103](https://github.com/zainali2103)
-
----
-
 ## License
 
-No license file is currently included. Add one (for example MIT) if you want others to reuse the code.
+Released under the [MIT License](LICENSE).
